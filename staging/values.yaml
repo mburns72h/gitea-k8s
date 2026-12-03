@@ -133,7 +133,9 @@ gitea:
 
     mailer:
       ENABLED: true
-      SMTP_ADDR: smtp-relay.smtp-relay.svc.cluster.local
+      # Via the HAProxy-fronted CNAME (relay pods or the Synology fallback),
+      # not the in-cluster smtp-relay Service directly.
+      SMTP_ADDR: smtp.home.mburnsfire.net
       SMTP_PORT: 25
       PROTOCOL: smtp
       FROM: "Gitea Stage <mburns72h+gitea-stage@gmail.com>"
