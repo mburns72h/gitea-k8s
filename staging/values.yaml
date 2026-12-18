@@ -7,7 +7,7 @@ image:
   repository: gitea-stage/gitea
   tag: "latest"
   # renovate: datasource=docker depName=gitea/gitea currentValue=latest-rootless
-  digest: "sha256:15ab7fadb44981a2b781f40c712cad07066197f395100ea1c6326e14e5bb073a"
+  digest: "sha256:90653821ae0010ec43d8cc186521dc4a967f24c48b28cece3200468e5409da06"
   pullPolicy: IfNotPresent
   rootless: true
 
